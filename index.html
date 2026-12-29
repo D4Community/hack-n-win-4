@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#03060c">
+  <title>Hack N Win 4.0 — Coming Soon</title>
+  <meta name="description" content="Hack N Win 4.0 is coming soon.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://d4community.github.io/hack-n-win-4/">
+  <meta property="og:title" content="Hack N Win 4.0 — Coming Soon">
+  <meta property="og:description" content="Hack N Win 4.0 is coming soon.">
+  <meta property="og:image" content="https://d4community.github.io/hack-n-win-4/assets/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="reveal.js" defer></script>
+</head>
+<body>
+  <main class="teaser titled">
+    <div class="scene" aria-hidden="true">
+      <picture>
+        <source media="(max-aspect-ratio: 3/5)" srcset="assets/horizon-portrait.webp">
+        <source media="(max-aspect-ratio: 11/10)" srcset="assets/horizon-square.webp">
+        <img src="assets/horizon.webp" alt="">
+      </picture>
+      <video id="loop" muted loop playsinline preload="none" tabindex="-1"></video>
+      <video id="intro" muted playsinline preload="none" tabindex="-1"></video>
+    </div>
+
+    <div class="opening" aria-hidden="true">
+      <div class="presents">
+        <img src="assets/d4-logo.webp" width="504" height="240" alt="">
+        <img class="tagline" src="assets/d4-tagline.webp" width="902" height="40" alt="">
+      </div>
+      <p class="prologue">A new hope rises.<br>A new battle begins.</p>
+    </div>
+
+    <header>
+      <div class="brand"><img src="assets/d4-logo.webp" width="504" height="240" alt="D4 Community"></div>
+      <button id="sound" aria-label="Sound" aria-pressed="false" hidden>
+        <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span>Sound <span class="state">off</span></span>
+      </button>
+    </header>
+
+    <div class="poster">
+      <h1>
+        <img class="title" src="assets/hack-n-win.svg" width="4404" height="1496" alt="Hack N Win">
+        <span class="edition"><img src="assets/edition.svg" width="1694" height="710" alt="4.0"></span>
+      </h1>
+      <p class="soon">Coming soon</p>
+    </div>
+
+    <footer>
+      <button id="replay" hidden>
+        <span class="circle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10a8.5 8.5 0 1 1 1.7 7.4M3.5 4v6h6"/></svg>
+        </span>
+        Replay intro
+      </button>
+      <button id="skip" hidden>Skip intro</button>
+      <button id="motion" class="circle" aria-label="Pause background" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M9 6v12M15 6v12"/><path class="play" d="M8 5.5v13l10.5-6.5z"/></svg>
+      </button>
+      <button id="fullscreen" class="circle" aria-label="Enter fullscreen" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="enter" d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
+          <path class="leave" d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>
+        </svg>
+      </button>
+    </footer>
+    <audio preload="none" loop src="assets/orbit.mp3"></audio>
+  </main>
+</body>
+</html>
